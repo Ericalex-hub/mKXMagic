@@ -1,0 +1,419 @@
+/* Fondo general y tipografías */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Verdana";
+    background: linear-gradient(#2b2f55 0,#050509 100%);
+    background-repeat: no-repeat;
+    color: #f5f3e8;
+}
+
+/* Contenedor principal */
+main {
+    max-width: 1100px;
+    height: auto;
+    margin: 40px auto;
+    padding: 20px 25px;
+    background: rgba(10, 10, 20, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(255, 215, 128, 0.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Barra de navegación */
+nav {
+    background: linear-gradient(90deg, #201328, #3a1d3f);
+    border-bottom: 2px solid #d4af37;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+nav h1 {
+    margin: 0;
+    padding: 12px 25px;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: #f7e7c6;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0 20px 10px 20px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav a {
+    color: #f7e7c6;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    font-size: 14px;
+}
+
+nav a:hover {
+    border-color: #d4af37;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* Títulos */
+h2, h3 {
+    color: #f7e7c6;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.4);
+    padding-bottom: 6px;
+    margin-top: 0;
+}
+
+/* Enlaces generales */
+a {
+    color: #f1d27a;
+}
+
+a:hover {
+    color: #ffe7a3;
+}
+
+/* Formularios estilo pergamino */
+form {
+    background: rgba(30, 25, 40, 0.9);
+    border-radius: 8px;
+    padding: 20px;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+    color: #f7e7c6;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+textarea,
+select {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    border: 1px solid #5b4b7a;
+    background: #161322;
+    color: #f5f3e8;
+    box-sizing: border-box;
+}
+
+textarea {
+    min-height: 80px;
+}
+
+/* Botones: estilo botón mágico */
+button,
+input[type="submit"] {
+    background: linear-gradient(135deg, #9b5de5, #f15bb5);
+    border: 1px solid #ffd700;
+    color: #1b1024;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 0 16px rgba(255, 215, 0, 0.9);
+}
+
+/* Tablas: lista de criaturas, magos, contratos */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: rgba(15, 12, 24, 0.95);
+}
+
+th, td {
+    padding: 8px 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+th {
+    background: rgba(50, 32, 70, 0.9);
+    color: #f7e7c6;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background: rgba(20, 16, 32, 0.9);
+}
+
+tr:hover {
+    background: rgba(80, 60, 120, 0.5);
+}
+
+/* Tarjetas opcionales (para mostrar criaturas/magos con estilo) */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: rgba(20, 16, 32, 0.95);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 8px;
+    padding: 12px 14px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+}
+
+.card-title {
+    font-weight: bold;
+    margin-bottom: 4px;
+    color: #ffe7a3;
+}
+
+.card-subtitle {
+    font-size: 13px;
+    color: #cbb6ff;
+}
+
+/* Mensajes de error/success */
+.alert {
+    padding: 8px 12px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.alert-error {
+    background: rgba(150, 30, 30, 0.85);
+    border: 1px solid #ff5c5c;
+}
+
+.alert-success {
+    background: rgba(40, 120, 40, 0.85);
+    border: 1px solid #8be37f;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px 0 25px 0;
+    font-size: 13px;
+    color: #b9b3d9;
+}
+/* Enlaces tipo botón */
+.btn-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 6px 14px;
+    border-radius: 16px;
+    background: rgba(212, 175, 55, 0.2);
+    border: 1px solid #d4af37;
+    color: #ffe7a3;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-link:hover {
+    background: rgba(212, 175, 55, 0.35);
+}
+
+/* ========== ANIMACIONES MÁGICAS ========== */
+
+/* Brillos y parpadeos mágicos */
+@keyframes brillo-magico {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.8; }
+}
+
+@keyframes levitar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+
+@keyframes girar-aura {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Efecto de pergamino que aparece */
+@keyframes aparecer-pergamino {
+    from { 
+        opacity: 0;
+        transform: scale(0.95) translateY(20px);
+    }
+    to { 
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* Efecto de texto brillante */
+.texto-magico {
+    animation: brillo-magico 3s infinite alternate;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.7);
+}
+
+/* Cartas/tarjetas con efectos */
+.carta-magica {
+    position: relative;
+    animation: aparecer-pergamino 0.6s ease-out;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.carta-magica:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(155, 93, 229, 0.3);
+    border-color: rgba(241, 91, 181, 0.5);
+}
+
+.carta-magica::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #f15bb5, transparent);
+    transition: left 0.6s;
+}
+
+.carta-magica:hover::before {
+    left: 100%;
+}
+
+/* Botones con efectos especiales */
+.btn-hechizo {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #9b5de5, #f15bb5);
+    border: 1px solid #ffd700;
+    color: #1b1024;
+    padding: 10px 24px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+.btn-hechizo:hover {
+    animation: levitar 0.5s ease-in-out;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.8);
+    transform: scale(1.05);
+}
+
+.btn-hechizo::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 5px;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.5);
+    opacity: 0;
+    border-radius: 100%;
+    transform: scale(1, 1) translate(-50%);
+    transform-origin: 50% 50%;
+}
+
+.btn-hechizo:focus:not(:active)::after {
+    animation: ripple 1s ease-out;
+}
+
+@keyframes ripple {
+    0% {
+        transform: scale(0, 0);
+        opacity: 0.5;
+    }
+    100% {
+        transform: scale(20, 20);
+        opacity: 0;
+    }
+}
+
+/* Aura mágica para elementos importantes */
+.aura-magica {
+    position: relative;
+}
+
+.aura-magica::after {
+    content: '';
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    border-radius: inherit;
+    background: linear-gradient(45deg, #9b5de5, #f15bb5, #fee440, #00bbf9);
+    z-index: -1;
+    opacity: 0.3;
+    animation: girar-aura 4s linear infinite;
+}
+
+/* Iconos mágicos parpadeantes */
+.icono-magico {
+    display: inline-block;
+    animation: brillo-magico 2s infinite alternate;
+    margin-right: 8px;
+}
+
+/* Formularios con efectos */
+.campo-magico:focus {
+    outline: none;
+    border-color: #9b5de5;
+    box-shadow: 0 0 0 3px rgba(155, 93, 229, 0.3);
+    animation: brillo-magico 1.5s infinite alternate;
+}
+
+/* Efecto de partículas (opcional, para fondos especiales) */
+.particulas {
+    position: relative;
+    overflow: hidden;
+}
+
+.particulas::before {
+    content: '✦ ✧ ✦ ✧';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    font-size: 20px;
+    color: rgba(212, 175, 55, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    animation: girar-aura 20s linear infinite;
+}
+
+/* ========== CLASES UTILITARIAS ========== */
+.animacion-entrada {
+    animation: aparecer-pergamino 0.8s ease-out;
+}
+
+.flotar-suave {
+    animation: levitar 3s ease-in-out infinite;
+}
+
+.brillar {
+    animation: brillo-magico 2s infinite alternate;
+}
